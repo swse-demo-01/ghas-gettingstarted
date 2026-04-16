@@ -11,6 +11,6 @@
     "mysql": "2.18.1",
     "serialize-javascript": "4.0.0",
     "node-fetch": "2.6.1",
-    "minimist": "1.2.5"
+    "minimist": "1.2.8"
   }
 }
