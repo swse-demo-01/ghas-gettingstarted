@@ -1,0 +1,16 @@
+{
+  "name": "ghas-demo-javascript",
+  "version": "1.0.0",
+  "description": "GHAS demo - vulnerable JavaScript application",
+  "main": "app.js",
+  "dependencies": {
+    "express": "4.17.1",
+    "lodash": "4.17.20",
+    "jsonwebtoken": "8.5.1",
+    "ejs": "3.1.6",
+    "mysql": "2.18.1",
+    "serialize-javascript": "4.0.0",
+    "node-fetch": "2.6.1",
+    "minimist": "1.2.5"
+  }
+}
